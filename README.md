@@ -1,7 +1,7 @@
 # 🎧 XDK Musique — pour les DJ de la radio XDK
 
-Mixe en direct avec **Virtual DJ** sur la radio de la TEAM XDK : **https://radio.winfordfa.fr** et le salon vocal
-**🎧・DJ LIVE** du Discord XDK TEAM GAMES.
+Mixe en direct avec **Virtual DJ** sur la radio de la TEAM XDK (le lien est sur le Discord XDK TEAM GAMES) et le salon vocal
+**🎧・DJ LIVE** du même Discord.
 
 ## ⬇️ Télécharger
 **[XDK-Musique.exe (dernière version)](https://github.com/XDK-Vito/XDK-Musique-releases/releases/latest/download/XDK-Musique.exe)**
